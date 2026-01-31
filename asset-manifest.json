@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Textly/static/css/main.f855e6bc.css",
+    "main.js": "/Textly/static/js/main.26e94e46.js",
+    "static/js/453.7c4348f1.chunk.js": "/Textly/static/js/453.7c4348f1.chunk.js",
+    "index.html": "/Textly/index.html",
+    "main.f855e6bc.css.map": "/Textly/static/css/main.f855e6bc.css.map",
+    "main.26e94e46.js.map": "/Textly/static/js/main.26e94e46.js.map",
+    "453.7c4348f1.chunk.js.map": "/Textly/static/js/453.7c4348f1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.26e94e46.js"
+  ]
+}
